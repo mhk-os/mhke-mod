@@ -33,6 +33,7 @@ MonoBehaviour:
   crashSound: {fileID: 8300000, guid: ebe3f2a6a93f74ea0851a8c1c756b86a, type: 3}
   respawnSound: {fileID: 8300000, guid: dce0b4f4549641b68041fbb24f8b6d12, type: 3}
   fallSound: {fileID: 8300000, guid: 5b2d7460f1514947b7173c44ce647ab5, type: 3}
+  squashSound: {fileID: 8300000, guid: 5be510e128ef34ad9b10700869199f57, type: 3}
   landSound: {fileID: 0}
   countdownSound: {fileID: 0}
   goSound: {fileID: 0}
@@ -127,6 +128,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 318723775f7f64cff8bcd03f9a592b8c, type: 2}
   - {fileID: 11400000, guid: 37494a9d4a1884f7daf1d9dc52593c9f, type: 2}
   - {fileID: 11400000, guid: 0390e45a70dae432ba93200e841f7639, type: 2}
+  - {fileID: 11400000, guid: 937399536071e436b93042925a7c0dbf, type: 2}
   sdkApi: 0
   sdkVersion: 
   unityVersion: 

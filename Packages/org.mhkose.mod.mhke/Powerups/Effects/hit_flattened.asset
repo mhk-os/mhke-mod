@@ -28,6 +28,7 @@ MonoBehaviour:
   - useCharacterAnimation
   - characterAnimation
   - applySound
+  - ownSquashSound
   duration: 3.1913152
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -77,6 +78,7 @@ MonoBehaviour:
   useCharacterAnimation: 0
   characterAnimation: 19
   applySound: {fileID: 8300000, guid: 3f5ce1420e10141df9397233c53fe5d1, type: 3}
+  ownSquashSound: 1
   expiringSound: {fileID: 0}
   expiringSoundLead: 3
   endSound: {fileID: 0}
