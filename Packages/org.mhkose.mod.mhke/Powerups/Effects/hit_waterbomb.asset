@@ -24,6 +24,7 @@ MonoBehaviour:
   - velocityDamping
   - spinTurns
   - applySound
+  - steadySpin
   duration: 2
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -43,6 +44,8 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 4
+  spinSeconds: 1.5
+  steadySpin: 1
   upwardImpulse: 0
   respawnOnEnd: 0
   respawnBackDistance: 15
