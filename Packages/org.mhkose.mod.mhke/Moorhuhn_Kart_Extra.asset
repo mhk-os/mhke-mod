@@ -35,8 +35,8 @@ MonoBehaviour:
   fallSound: {fileID: 8300000, guid: 5b2d7460f1514947b7173c44ce647ab5, type: 3}
   squashSound: {fileID: 8300000, guid: 5be510e128ef34ad9b10700869199f57, type: 3}
   landSound: {fileID: 0}
-  countdownSound: {fileID: 0}
-  goSound: {fileID: 0}
+  countdownSound: {fileID: 8300000, guid: 7562dde7952a441f990c229ae465b946, type: 3}
+  goSound: {fileID: 8300000, guid: 76aea4e329a84d60b2615b3e5c708600, type: 3}
   itemPickupSound: {fileID: 8300000, guid: f854b421156c24a33b1f9cf3c1922f04, type: 3}
   scratchSound: {fileID: 8300000, guid: fba07976861af4def8462d371839191a, type: 3}
   offroadLoop: {fileID: 0}
