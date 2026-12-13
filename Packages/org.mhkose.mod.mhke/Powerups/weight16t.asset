@@ -28,17 +28,17 @@ MonoBehaviour:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.05
+      value: 0.025
       inSlope: 0
-      outSlope: 0.06999999
+      outSlope: 0.12
       tangentMode: 0
       weightedMode: 0
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
       time: 1
-      value: 0.12
-      inSlope: 0.06999999
+      value: 0.145
+      inSlope: 0.12
       outSlope: 0
       tangentMode: 0
       weightedMode: 0
