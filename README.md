@@ -4,6 +4,10 @@ Moorhuhn Kart Extra as a mod for Moorhuhn Kart: Open Source Edition, with 10 tra
 
 Track proportions are corrected against the original games' road widths and lap lengths relative to kart size. Outdoor, Scribble Blocks, Kart Track, Moon and Docklands were enlarged ×1.495; Desert, Canyon, Ice, Volcano and Graveyard were reduced ×0.748 to remove the import's inconsistent scale groups. Item boxes retain their size and ground clearance; racing lines, collision, grids and track distances follow the corrected geometry, and lighting was rebaked. This changes lap times and invalidates old track ghosts.
 
+## Water bomb
+
+Drive through a puddle and the kart spins at 6 turns per second. It spins at full speed for 2 seconds, then faces forward as soon as you regain control.
+
 ## Fireball
 
 The fireball floats above the road and spins upright like a kart, not end over end. Its local-X spin pivot is oriented upright, with the mesh counter-rotated to retain its neutral pose. The visual uses scale 0.5377778, a third larger than the previous 0.40333334, and its collision radius grows with it from 0.2 m to 0.26666668 m so the bigger ball still meets walls and roofs at its surface; the 1 m kart hit radius is unchanged. Its straight-line chase speed is 54.1875 m/s, 1.5 times the previous 36.125 m/s. This is the speed whenever it is not closing in on the leader: the close-pursuit and ahead-waiting speeds below follow the leader's top speed and stay as they were. The half-speed wall escape scales with it. The flight sound has a 2 m minimum distance and 60 m maximum distance.

@@ -23,6 +23,7 @@ MonoBehaviour:
   - gripMultiplier
   - velocityDamping
   - spinTurns
+  - spinTurnsPerSecond
   - applySound
   - steadySpin
   duration: 2
@@ -44,6 +45,7 @@ MonoBehaviour:
   invertSteering: 0
   freezeKart: 0
   spinTurns: 4
+  spinTurnsPerSecond: 6
   spinSeconds: 1.5
   steadySpin: 1
   upwardImpulse: 0
