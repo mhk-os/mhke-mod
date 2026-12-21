@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 944163982119324945, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.d1a5823abf0cd11.6d25a81
+      objectReference: {fileID: 0}
     - target: {fileID: 3268269865626665177, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
       propertyPath: m_Name
       value: ItemBox_Extra_Special
@@ -201,6 +205,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.d4754af
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -275,6 +283,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.14fb7d81
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -412,6 +424,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.16d2326f
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -518,6 +534,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.2645a31b
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -592,6 +612,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.27012938
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -666,6 +690,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.2cdde082
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -740,6 +768,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.2dd7e7d6
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -814,6 +846,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 944163982119324945, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.d1a5823abf0cd11.2f0d8e98
+      objectReference: {fileID: 0}
     - target: {fileID: 3268269865626665177, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
       propertyPath: m_Name
       value: ItemBox_Extra_Special
@@ -1100,6 +1136,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.343e1b1d
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -2390,6 +2430,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 944163982119324945, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.d1a5823abf0cd11.3dff7a56
+      objectReference: {fileID: 0}
     - target: {fileID: 3268269865626665177, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
       propertyPath: m_Name
       value: ItemBox_Extra_Special
@@ -2591,6 +2635,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.4e4999c1
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -2844,6 +2892,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.50d96af0
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -2918,6 +2970,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.5283cf2a
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -2992,6 +3048,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.53ab59c2
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3099,6 +3159,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.590a4bba
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3173,6 +3237,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.59c0751c
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3247,6 +3315,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.5b0f568b
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3321,6 +3393,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.5c368a58
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3395,6 +3471,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 944163982119324945, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.d1a5823abf0cd11.5d4c6c03
+      objectReference: {fileID: 0}
     - target: {fileID: 3268269865626665177, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
       propertyPath: m_Name
       value: ItemBox_Extra_Special
@@ -3469,6 +3549,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.61d2184c
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3543,6 +3627,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.61e19e5f
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3617,6 +3705,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 419950909792559716, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.5d3f720a149a264.680dbfd5
+      objectReference: {fileID: 0}
     - target: {fileID: 3666793627611509958, guid: d24020bff4d61448f8cd86d53ce5ef8f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3368983
@@ -3775,6 +3867,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 550373926249154542}
     m_Modifications:
+    - target: {fileID: 944163982119324945, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
+      propertyPath: gameplayId
+      value: 510a6a4d9e13d44d5973b0c828a4cfa6.d1a5823abf0cd11.7dedf1ae
+      objectReference: {fileID: 0}
     - target: {fileID: 3268269865626665177, guid: 1e69ddb5dd7d64d698c30b7e05a80c2e, type: 3}
       propertyPath: m_Name
       value: ItemBox_Extra_Special
@@ -8316,6 +8412,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41c3d7ecd760423a91df619abd47f61e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: MHK.Runtime::MHK.Race.CollapsingBridge
+  gameplayId: 510a6a4d9e13d44d5973b0c828a4cfa6.21d4824b18fa0a60.0
   route: {fileID: 5414095848512376900}
   gates:
   - left: {x: -47.496, y: 0, z: 68.584}
