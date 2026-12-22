@@ -38,6 +38,7 @@ MonoBehaviour:
   blocksItemUse: 0
   invertSteering: 0
   freezeKart: 1
+  fallsWhileHeld: 1
   spinTurns: 0
   upwardImpulse: 0
   respawnOnEnd: 1

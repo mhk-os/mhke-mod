@@ -25,7 +25,6 @@ MonoBehaviour:
   - spinTurns
   - spinTurnsPerSecond
   - applySound
-  - steadySpin
   duration: 2
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -46,8 +45,6 @@ MonoBehaviour:
   freezeKart: 0
   spinTurns: 4
   spinTurnsPerSecond: 6
-  spinSeconds: 1.5
-  steadySpin: 1
   upwardImpulse: 0
   respawnOnEnd: 0
   respawnBackDistance: 15

@@ -16,7 +16,7 @@ MonoBehaviour:
   title: Moorhuhn Kart Extra
   author: Phenomedia / Sproing (original), MHK:OSE port
   version: 
-  description: Tracks and powerups of Moorhuhn Kart (2002) and Moorhuhn Kart Extra (2003).
+  description: Adds content from Moorhuhn Kart Extra.
   loadOrder: 10
   includes: []
   logo: {fileID: 2800000, guid: 7a8cb56aa90642bcb71fb15c5e6f2c48, type: 3}
